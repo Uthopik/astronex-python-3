@@ -80,6 +80,6 @@ yay -S astronex
 - Maitreya astrology (https://github.com/Uthopik/maitreya-astrology)
 - Oroboros astrology (https://github.com/Uthopik/oroboros-astrology)
 - Zodiac astrology (https://github.com/Uthopik/zodiac-astrology)
-- Numerología en **Base 9** y **Base 22** (https://github.com/Uthopik/numerology)
+- Numerología en **Base 9**, **Base 22** y **Triángulo Divino** (https://github.com/Uthopik/numerology)
 
 <img src="img/astro5.gif" alt="splash" width="100%">
